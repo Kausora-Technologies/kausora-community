@@ -27,7 +27,7 @@ developers, and partners.
 - **No credentials** — No API keys, tokens, passwords, or secrets
 - **No client information** — No client names, project details, or NDA-covered content
 - **No internal Kausora information** — No unreleased features, internal roadmap details, or proprietary IP
-- **No security vulnerability disclosures** — Report these privately at contact@kausora.com
+- **No security vulnerability disclosures** — Report these privately at [contact@kausora.com](mailto:contact@kausora.com)
 
 ## How to get the most out of this community
 

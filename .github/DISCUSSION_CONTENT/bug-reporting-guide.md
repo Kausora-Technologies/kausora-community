@@ -37,7 +37,7 @@ If you've found a security issue, contact us privately at
 ## Before you post
 
 1. Search existing bug reports — it may already be reported or fixed
-2. Check the [Known Issues](#) pinned discussion
+2. Check the **Known Issues** pinned discussion (linked at the top of Bug Reports)
 3. Make sure you're on the latest version
 
 ## After you post

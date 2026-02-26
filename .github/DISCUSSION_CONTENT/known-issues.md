@@ -3,7 +3,7 @@
 This discussion is maintained by the Kausora team. It lists active known issues across
 all products with available workarounds and status updates.
 
-**Last updated:** <!-- Kausora team: update this date when making changes -->
+**Last updated:** _YYYY-MM-DD — update this when making changes_
 
 ---
 
@@ -29,5 +29,5 @@ Kausora team: use the row format below when adding issues.
 
 ---
 
-*Found a bug not listed here? Post in [Bug Reports](../../discussions/new?category=bug-reports).*
+*Found a bug not listed here? Post in **Bug Reports**.*
 *For urgent issues, contact [contact@kausora.com](mailto:contact@kausora.com).*
