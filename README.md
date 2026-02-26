@@ -32,3 +32,5 @@ developers, and partners to ask questions, share feedback, and stay up to date o
 ## Need private support?
 
 For account, billing, or sensitive issues: [contact@kausora.com](mailto:contact@kausora.com)
+
+Please also read our [Code of Conduct](CODE_OF_CONDUCT.md).
