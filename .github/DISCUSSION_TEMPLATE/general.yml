@@ -25,6 +25,7 @@ body:
     id: topic
     attributes:
       label: What would you like to discuss?
+      description: Share your thoughts, questions, or anything else that does not fit another category.
     validations:
       required: true
 
