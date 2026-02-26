@@ -1,0 +1,88 @@
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Before you submit
+
+        - Search existing bug reports to avoid duplicates
+        - **Do not include** API keys, credentials, client data, or any confidential information
+        - For security vulnerabilities, contact [contact@kausora.com](mailto:contact@kausora.com) privately — do not post here
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product Area
+      description: Which Kausora product is this bug related to?
+      options:
+        - ROS 2 / Robotics Tooling
+        - SaaS Platform
+        - Embedded / Hardware+Software
+        - General
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What version are you running?
+      placeholder: "e.g. 1.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - "Critical — system is unusable"
+        - "High — major feature broken"
+        - "Medium — feature partially broken, workaround exists"
+        - "Low — minor issue"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Step-by-step instructions to reproduce the issue.
+      placeholder: |
+        1. Go to...
+        2. Click on...
+        3. See error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      description: What actually happened?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality Acknowledgment
+      options:
+        - label: I confirm this report contains no API keys, credentials, client data, NDA-covered information, or internal Kausora IP.
+          required: true

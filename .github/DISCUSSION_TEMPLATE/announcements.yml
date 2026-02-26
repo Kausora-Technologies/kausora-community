@@ -1,0 +1,10 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📣 Announcement
+
+        This category is for official updates from the Kausora team.
+        Community members can comment but cannot create new announcements.
+
+        For questions or feedback about this announcement, use the **Q&A** or **General** categories.

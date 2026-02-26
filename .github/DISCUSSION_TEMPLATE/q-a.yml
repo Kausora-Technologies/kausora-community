@@ -1,0 +1,47 @@
+title: "[Q&A]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Ask a question
+
+        Search existing Q&A threads before posting — your question may already be answered.
+
+        **Do not include** any confidential information, credentials, or client-specific details.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product Area
+      description: Which product area does your question relate to?
+      options:
+        - ROS 2 / Robotics Tooling
+        - SaaS Platform
+        - Embedded / Hardware+Software
+        - General
+    validations:
+      required: true
+
+  - type: textarea
+    id: trying
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal or the task you are working on.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you already tried?
+      description: What steps have you taken? What did you find?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality Acknowledgment
+      options:
+        - label: I confirm this question contains no API keys, credentials, client data, NDA-covered information, or internal Kausora IP.
+          required: true

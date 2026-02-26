@@ -1,0 +1,37 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## General Discussion
+
+        Use this category for topics that do not fit elsewhere.
+
+        **Do not include** any confidential information, credentials, or client-specific details.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product Area
+      description: Which product area does this relate to?
+      options:
+        - ROS 2 / Robotics Tooling
+        - SaaS Platform
+        - Embedded / Hardware+Software
+        - General
+    validations:
+      required: true
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: What would you like to discuss?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality Acknowledgment
+      options:
+        - label: I confirm this post contains no API keys, credentials, client data, NDA-covered information, or internal Kausora IP.
+          required: true

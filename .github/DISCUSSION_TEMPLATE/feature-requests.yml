@@ -1,0 +1,56 @@
+title: "[Feature Request]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Suggest a feature
+
+        The best feature requests describe the **problem** you're trying to solve, not just the solution.
+        Search existing requests before submitting — if yours already exists, upvote it instead.
+
+        **Do not include** any confidential information, client data, or internal Kausora IP.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product Area
+      description: Which product area does this feature relate to?
+      options:
+        - ROS 2 / Robotics Tooling
+        - SaaS Platform
+        - Embedded / Hardware+Software
+        - General
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: What problem are you trying to solve? What is the current limitation?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How would you like to see this problem solved?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternative solutions or workarounds?
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality Acknowledgment
+      options:
+        - label: I confirm this request contains no API keys, credentials, client data, NDA-covered information, or internal Kausora IP.
+          required: true
