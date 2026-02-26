@@ -29,8 +29,8 @@ developers, and partners to ask questions, share feedback, and stay up to date o
 - **No internal Kausora information** — Do not share unreleased features, internal roadmap details, or proprietary IP
 - **No security vulnerability disclosures** — Do not post security issues publicly. Report them privately at [contact@kausora.com](mailto:contact@kausora.com)
 
+> Full details in our [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Need private support?
 
 For account, billing, or sensitive issues: [contact@kausora.com](mailto:contact@kausora.com)
-
-Please also read our [Code of Conduct](CODE_OF_CONDUCT.md).
