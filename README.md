@@ -27,7 +27,7 @@ developers, and partners to ask questions, share feedback, and stay up to date o
 - **No credentials** — Do not post API keys, tokens, passwords, or any secrets
 - **No client information** — Do not share client names, project details, or anything covered by NDA
 - **No internal Kausora information** — Do not share unreleased features, internal roadmap details, or proprietary IP
-- **Security vulnerabilities** — Do not post security issues publicly. Contact us privately at [contact@kausora.com](mailto:contact@kausora.com)
+- **No security vulnerability disclosures** — Do not post security issues publicly. Report them privately at [contact@kausora.com](mailto:contact@kausora.com)
 
 ## Need private support?
 
