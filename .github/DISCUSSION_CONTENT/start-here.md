@@ -14,7 +14,7 @@ developers, and partners.
 
 | Category | Use it for |
 |---|---|
-| 📣 **Announcements** | Official updates from the Kausora team |
+| 📣 **Announcements** | Official updates from the Kausora team (read-only for community members) |
 | 🐛 **Bug Reports** | Something isn't working as expected |
 | 💡 **Feature Requests** | Ideas and improvements you'd like to see |
 | ❓ **Q&A** | Questions about setup, usage, and integrations |
@@ -43,4 +43,4 @@ security, or sensitive issues.
 
 ---
 
-*This discussion is pinned. See also: [Code of Conduct](../../CODE_OF_CONDUCT.md)*
+*This discussion is pinned. See also: [Code of Conduct](https://github.com/Kausora-Technologies/kausora-community/blob/main/CODE_OF_CONDUCT.md)*

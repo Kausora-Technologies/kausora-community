@@ -32,7 +32,7 @@ Upvotes help us understand demand. High-upvote requests get prioritised.
 
 ## Keep confidentiality in mind
 
-> ⚠️ Do not share client names, project details, NDA-covered information, or internal Kausora IP.
+> ⚠️ Do not share API keys, credentials, client names, project details, NDA-covered information, or internal Kausora IP.
 
 Describe your use case generically: "we're building a system that does X"
 rather than "our client [name] needs Y".

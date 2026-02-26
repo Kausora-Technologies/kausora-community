@@ -3,7 +3,7 @@
 This discussion is maintained by the Kausora team. It lists active known issues across
 all products with available workarounds and status updates.
 
-**Last updated:** _YYYY-MM-DD — update this when making changes_
+**Last updated:** 2026-02-27 <!-- Kausora team: update this date when making changes -->
 
 ---
 
